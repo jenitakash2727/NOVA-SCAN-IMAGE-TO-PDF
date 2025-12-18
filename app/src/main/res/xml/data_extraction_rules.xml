@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- EMPTY = NO CLOUD BACKUP -->
+    </cloud-backup>
+
+    <device-transfer>
+        <!-- EMPTY = NO DEVICE TRANSFER -->
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Don't backup user data for privacy -->
+    <exclude domain="file" path="NovaScan_PDFs/" />
+    <exclude domain="file" path="Pictures/" />
+    <exclude domain="file" path="Images/" />
+    <exclude domain="database" path="." />
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="external" path="." />
+</full-backup-content>

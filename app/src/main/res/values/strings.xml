@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NOVA SCAN</string>
+
+    <!-- Image Editor Strings -->
+    <string name="image_editor">Image Editor</string>
+    <string name="save">SAVE</string>
+    <string name="image_position">1/2</string>  <!-- Keep as is or use &#189; -->
+    <string name="image_dimensions">1024 x 1024 pixels</string>
+    <string name="rotate_flip">ROTATE &amp; FLIP</string>
+    <string name="rotate_left">90° Left</string>
+    <string name="rotate_right">90° Right</string>
+    <string name="flip_h">Flip H</string>
+    <string name="flip_v">Flip V</string>
+    <string name="enhancement">ENHANCEMENT</string>
+    <string name="auto">Auto</string>
+    <string name="black_white">B&amp;W</string>
+    <string name="color">Color</string>
+    <string name="sharpen">Sharpen</string>
+    <string name="crop_tools">CROP TOOLS</string>
+    <string name="auto_crop">Auto Crop</string>
+    <string name="manual_crop">Manual</string>
+    <string name="x_coordinate">X</string>
+    <string name="y_coordinate">Y</string>
+    <string name="width">Width</string>
+    <string name="height">Height</string>
+    <string name="zero">0</string>
+    <string name="apply_crop">APPLY CROP</string>
+    <string name="page_sizes">PAGE SIZES</string>
+    <string name="a4_size">A4</string>
+    <string name="letter_size">Letter</string>
+    <string name="a5_size">A5</string>
+    <string name="legal_size">Legal</string>
+    <string name="adjustments">ADJUSTMENTS</string>
+    <string name="brightness">Brightness</string>
+    <string name="brightness_value">1.0</string>
+    <string name="image_preview">Image Preview</string>
+
+    <!-- Gallery Strings -->
+    <string name="gallery">Gallery</string>
+    <string name="select">Select</string>
+    <string name="done">Done</string>
+    <string name="select_images">Select Images</string>
+    <string name="images_selected">0 images selected</string>
+    <string name="images_selected_format">%d images selected</string>  <!-- ONLY ONE HERE -->
+    <string name="add_selected">Add Selected</string>
+
+    <!-- Dashboard Strings -->
+    <string name="your_images">Your Images</string>
+    <string name="remove_all">Remove All</string>
+    <string name="add_images">+ Add Images</string>
+    <string name="open_gallery">Open Gallery</string>
+    <string name="edit_images">Edit Images</string>
+    <string name="camera">Camera</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="please_select_images">Please select images first</string>
+    <string name="photo_captured">Photo captured successfully</string>
+
+    <!-- Main Activity Strings -->
+    <string name="get_started">GET STARTED</string>
+    <string name="back">Back</string>
+
+    <!-- Image Editor Action Strings -->
+    <string name="right">right</string>
+    <string name="left">left</string>
+    <string name="rotated_message">Rotated %1$d° %2$s</string>
+    <string name="flipped_horizontal">Flipped horizontally</string>
+    <string name="flipped_vertical">Flipped vertically</string>
+    <string name="auto_enhance_applied">Auto enhance applied</string>
+    <string name="black_white_applied">Black &amp; White filter applied</string>
+    <string name="color_filter_applied">Color filter applied</string>
+    <string name="sharpening_applied">Sharpening applied</string>
+    <string name="auto_crop_detected">Auto crop detected</string>
+    <string name="manual_crop_mode">Manual crop mode enabled</string>
+    <string name="crop_applied_message">Crop applied: X=%1$d, Y=%2$d, Width=%3$d, Height=%4$d</string>
+    <string name="invalid_crop_values">Please enter valid numbers</string>
+    <string name="page_size_set">Page size set to %s</string>
+    <string name="image_saved">Image saved successfully</string>
+
+
+    <!-- Add these lines to your existing strings.xml -->
+    <string name="gallery_image">Gallery image</string>
+    <string name="checkmark">Selected</string>
+    <string name="image_item">Image</string>
+    <string name="save_pdf">SAVE PDF</string>
+    <string name="create_pdf">Create PDF</string>
+    <string name="pdf_created">PDF created successfully</string>
+    <string name="select_images_for_pdf">Please select images to create PDF</string>
+    <string name="creating_pdf">Creating PDF from %d images...</string>
+
+
+    <string name="pdf_icon">PDF Icon</string>
+    <string name="document_name_pdf">document_name.pdf</string>
+    <string name="sample_file_size">1.2 MB</string>
+    <string name="sample_date">Dec 10, 14:30</string>
+    <string name="open">Open</string>
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="open_pdf">Open PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="delete_pdf">Delete PDF</string>
+
+
+
+
+
+
+</resources>
